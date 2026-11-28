@@ -93,3 +93,7 @@ end open location
 2. Run `npm install` to build the dependencies.
 3. Rename `.env.example` to `.env` and fill in your specific Slack and Box API credentials.
 4. Run `npm start` to boot the bot.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). Contributions are welcome: see [CONTRIBUTING](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
